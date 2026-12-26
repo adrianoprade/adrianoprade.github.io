@@ -1,0 +1,15 @@
+# Keep source documents and private drafts out of the site.
+*.pdf
+*.PDF
+
+# Allow the public version of my CV
+!/docs/assets/cv.pdf
+
+*.tex
+*.aux
+*.log
+private/
+drafts/
+.env*
+.DS_Store
+Thumbs.db
